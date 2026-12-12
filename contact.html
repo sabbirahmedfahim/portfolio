@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Sabbir Ahmed Fahim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Contact Me</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section>
+    <h2>Contact Form</h2>
+
+    <form action="#" method="post">
+
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter your name"><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" placeholder="Enter your email"><br>
+
+      <label for="message">Message or Feedback:</label><br>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea><br>
+
+      <p><b>Interests:</b></p>
+      <input type="checkbox" id="web" name="interest" value="Web Design">
+      <label for="web">Web Design</label><br>
+      <input type="checkbox" id="prog" name="interest" value="Programming">
+      <label for="prog">Programming</label><br>
+      <input type="checkbox" id="db" name="interest" value="Database">
+      <label for="db">Database</label><br>
+
+      <p><b>Preferred Contact Method:</b></p>
+      <input type="radio" id="m-email" name="method" value="Email">
+      <label for="m-email">Email</label><br>
+      <input type="radio" id="m-phone" name="method" value="Phone">
+      <label for="m-phone">Phone</label><br>
+      <input type="radio" id="m-msg" name="method" value="Message">
+      <label for="m-msg">Message</label><br>
+
+      <p><label for="dept"><b>Department:</b></label></p>
+      <select id="dept" name="department">
+        <option value="cse">CSE</option>
+        <option value="eee">EEE</option>
+        <option value="bba">BBA</option>
+        <option value="english">English</option>
+      </select>
+
+      <p>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="alert('Thank you! This is an alert button.')">Alert</button>
+      </p>
+
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Sabbir Ahmed Fahim. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
